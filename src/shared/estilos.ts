@@ -28,4 +28,4 @@ export function classeBotao({ secundario = false }: { secundario?: boolean } = {
 export const botaoRemover =
   'cursor-pointer self-start rounded-md border border-perigo-borda bg-white px-3 py-1.5 text-[0.8rem] text-perigo hover:bg-perigo-fundo'
 
-export const pagina = 'flex min-w-0 max-w-180 flex-1 flex-col gap-5 overflow-y-auto p-8'
+export const pagina = 'flex min-w-0 flex-1 flex-col gap-5 overflow-y-auto p-8'

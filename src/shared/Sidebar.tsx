@@ -87,9 +87,15 @@ export default function Sidebar({ aberta, onAlternar }: SidebarProps) {
         <ul className="flex flex-col gap-1 px-3 py-2">
           {itens.map((item) => (
             <li key={item.id}>
+              {/* itens sem rota ainda não existem: aparecem desabilitados */}
               <button
-                className={classeItem}
-                title={aberta ? undefined : item.rotulo}
+                className={clsx(
+                  classeItem,
+                  !item.rota &&
+                    'disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent',
+                )}
+                title={aberta ? (item.rota ? undefined : 'Em breve') : item.rotulo}
+                disabled={!item.rota}
                 onClick={item.rota ? () => navigate(item.rota!) : undefined}
               >
                 <svg viewBox="0 0 24 24" aria-hidden="true" className="size-5.5 shrink-0 fill-destaque">
