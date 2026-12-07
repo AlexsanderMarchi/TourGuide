@@ -8,8 +8,8 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   server: {
     proxy: {
-      // "/api": "https://tourguide.forjahub.online",
-      '/api': 'http://localhost:8080'
+      "/api": "https://tourguide.forjahub.online",
+      // '/api': 'http://localhost:8080'
     },
   },
 });
